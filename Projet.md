@@ -73,7 +73,7 @@ The Python libraries and modules used must be well-documented.
 
 ### 6. Monitoring and Validation
 
-The client, Mr. Fourmillion, will be involved in the development process to provide regular feedback and validation.
+We plan to collaborate closely with the client, seeking expert input to refine and enhance the simulation program. Our goal is to assist the client in developing a program that aligns seamlessly with their expectations, ensuring a tailored and effective solution.
 
 ### 7. Conclusion
 
