@@ -3,11 +3,13 @@
 ### 1. Introduction
 - 1.1 Context
 
-    Mr. Fourmillion is an ant enthusiast working at a museum. He wants to develop a 3D ant colony simulation application. This application should allow for the creation and management of an ant colony with configurable parameters, such as adding ants, galleries, food, etc.
+    Mr. Fourmillion is an ant enthusiast working at a museum. He wants to develop a 3D ant colony simulation application. This application should allow for the creation and management of an ant colony with configurable parameters, such as adding ants, galleries, food, etc. Our program has been carefully designed to accommodate and inspire a wide range of individuals, non-professional and experts alike will be able to use it easily.
 
 - 1.2 Objective
 
     The goal of this project is to design and develop a Python application capable of simulating a 3D ant colony. The simulation should provide a realistic and interactive environment. The ants should exhibit autonomous behavior through artificial intelligence (AI) algorithms and adhere to traditional roles within the colony (workers, queen, etc.).
+    
+    The program aims to help the customer understand their ants and therefore act accordingly. Understanding the behavior of ants will allow the customer to adapt settings in their environment. It will also allow the user to know what it is not recommended to do to maintain the survival of the ants studied
 
 ### 2. Functional Specifications
 - 2.1 Minimum Viable Product (MVP)
@@ -27,20 +29,21 @@ Allowing the client to interact with the number of ants and the amount of availa
     >The application should present a 3D simulation of the ant colony with a graphical user interface.
 
     Adding Ants: 
-    >Users should be able to add new ants to the colony.
+    >Users should be able to add new ants to the colony. There will be a diverse array of ants, each catering to the specific needs of the queen. A 
+particular type of ant, dictated by the hierarchy, will emerge when the larva reaches maturity.
 
     Galleries and Food: 
     >Users should be able to create galleries and distribute food in the environment.
 
     Ant AI: 
     >Ants should be equipped with AI algorithms to enable them to move, search for food, interact with the environment, and fulfill their specific roles.
+We have chosen to implement a basic AI in our simulation to enhance fairness. By providing ants with a simple AI, they gain the ability to make individual choices, promoting a more nuanced and varied behavior compared to a uniform algorithm applied to each ant. The aim of this approach is to isolate the behavior of each ant within the program, allowing for a more realistic and dynamic simulation where each ant can respond autonomously to its environment.
 
     Ant Roles: 
-    >Ants should adhere to their roles within the colony (workers, queen, etc.) with role-specific behaviors.
+    >Ants should adhere to their roles within the colony (workers, queen, etc.) with role-specific behaviors. For instance, workers are dedicated to tasks such as construction, food collection, and other essential activities. The queen, on the other hand, ensures reproduction and the colony's long-term survival. The specialization of roles enhances efficiency and guarantees the prosperous survival of the community as a whole.
 
     Pheromones: 
-    >Ants should emit pheromones to communicate with each other and mark paths.
-
+    >Ants should emit pheromones to communicate with each other and mark paths. This chemical communication system plays a pivotal role in the cohesion and organization of the colony. As ants move about their environment, they release pheromones, leaving a trail that can be followed by other members.This allows other ants to find their way back to food or simply return to the nest.
 - 2.3 Time Management
 
     Clock: 
