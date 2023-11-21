@@ -76,6 +76,12 @@ The client, Mr. Fourmillion, will be involved in the development process to prov
 
 This project specification outlines the requirements for a 3D ant colony simulation. The MVP includes a basic simulation with a single ant, a clock, time management, and minimal interactions. The project will be executed by the "2TL2-6" group over a 7-week period, following an agile methodology for flexibility.
 # Implémentation et démo du MVP du projet
+
+La MVP de notre projet consistera à placer une fourmi dans un carrée plein.
+Une horloge sera mise en place pour voir le temps qui passe et ,chaque jour, la fourmi aura une chance de mourir et de récupérer de la nourriture.
+La fourmi avance et creuse toute seule mais elle n'est pas envore soumise à la gravité.
+Le client pourra intéragir avec le nombre de fourmi et la quantité de nourriture à disposition.
+
 # Analyse du projet - Diagrammes d'architecture et de classes
 # Projet : Spécifications de méthodes et de classes
 # Planification et organisation du projet
