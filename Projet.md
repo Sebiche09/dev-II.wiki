@@ -1,83 +1,77 @@
 # Cahier des charges du projet
-## Project Specification - 3D Ant Colony Simulation
-### 1. Introduction
-- 1.1 Context
+# Spécifications du Projet - Simulation de Colonie de Fourmis en 3D
 
-    Mr. Fourmillion is an ant enthusiast working at a museum. He wants to develop a 3D ant colony simulation application. This application should allow for the creation and management of an ant colony with configurable parameters, such as adding ants, galleries, food, etc. Our program has been carefully designed to accommodate and inspire a wide range of individuals, non-professional and experts alike will be able to use it easily.
+## 1. Introduction
+### 1.1 Contexte
 
-- 1.2 Objective
+M. Fourmillion, passionné par les fourmis et travaillant dans un musée, souhaite développer une application de simulation de colonie de fourmis en 3D. Cette application permettra la création et la gestion d'une colonie de fourmis avec des paramètres configurables tels que l'ajout de fourmis, de galeries, de nourriture, etc. Notre programme a été soigneusement conçu pour être accessible à un large public, aussi bien aux non-professionnels qu'aux experts.
 
-    The goal of this project is to design and develop a Python application capable of simulating a 3D ant colony. The simulation should provide a realistic and interactive environment. The ants should exhibit autonomous behavior through artificial intelligence (AI) algorithms and adhere to traditional roles within the colony (workers, queen, etc.).
-    
-    The program aims to help the customer understand their ants and therefore act accordingly. Understanding the behavior of ants will allow the customer to adapt settings in their environment. It will also allow the user to know what it is not recommended to do to maintain the survival of the ants studied
+### 1.2 Objectif
 
-### 2. Functional Specifications
-- 2.1 Minimum Viable Product (MVP)
+L'objectif de ce projet est de concevoir et développer une application en Python capable de simuler une colonie de fourmis en 3D. La simulation devrait offrir un environnement réaliste et interactif. Les fourmis devront présenter un comportement autonome grâce à des algorithmes d'intelligence artificielle (IA) et respecter les rôles traditionnels au sein de la colonie (ouvrières, reine, etc.).
 
-    The MVP for our project includes:
+Le programme vise à aider l'utilisateur à comprendre le comportement des fourmis afin qu'il puisse agir en conséquence. Comprendre le comportement des fourmis permettra à l'utilisateur d'ajuster les paramètres de leur environnement et de savoir ce qu'il ne faut pas faire pour assurer la survie des fourmis étudiées.
 
-    >Placing an ant in a filled square, representing the initial environment.
-Implementing a clock to keep track of the passage of time.
-Each day, ants have a chance to die and collect food.
-Allowing ants to move and dig automatically, but without accounting for gravity.
-The absence of a graphical user interface (GUI). The code should be launched with parameters.
-Allowing the client to interact with the number of ants and the amount of available food.
+## 2. Spécifications Fonctionnelles
+### 2.1 Produit Minimum Viable (PMV)
 
-- 2.2 Colony Simulation
+Le PMV pour notre projet comprend :
 
-    3D Environment: 
-    >The application should present a 3D simulation of the ant colony with a graphical user interface.
+- Placer une fourmi dans un carré rempli, représentant l'environnement initial.
+- Implémenter une horloge pour suivre le passage du temps.
+- Chaque jour, les fourmis ont une chance de mourir et de collecter de la nourriture.
+- Permettre aux fourmis de se déplacer et de creuser automatiquement, mais sans tenir compte de la gravité.
+- Absence d'une interface utilisateur graphique (GUI). Le code devrait être lancé avec des paramètres.
+- Permettre au client d'interagir avec le nombre de fourmis et la quantité de nourriture disponible.
 
-    Adding Ants: 
-    >Users should be able to add new ants to the colony. There will be a diverse array of ants, each catering to the specific needs of the queen. A 
-particular type of ant, dictated by the hierarchy, will emerge when the larva reaches maturity.
+### 2.2 Simulation de Colonie
 
-    Galleries and Food: 
-    >Users should be able to create galleries and distribute food in the environment.
+#### Environnement 3D :
+L'application devrait présenter une simulation 3D de la colonie de fourmis avec une interface utilisateur graphique.
 
-    Ant AI: 
-    >Ants should be equipped with AI algorithms to enable them to move, search for food, interact with the environment, and fulfill their specific roles.
-We have chosen to implement a basic AI in our simulation to enhance fairness. By providing ants with a simple AI, they gain the ability to make individual choices, promoting a more nuanced and varied behavior compared to a uniform algorithm applied to each ant. The aim of this approach is to isolate the behavior of each ant within the program, allowing for a more realistic and dynamic simulation where each ant can respond autonomously to its environment.
+#### Ajout de Fourmis :
+Les utilisateurs devraient pouvoir ajouter de nouvelles fourmis à la colonie. Il y aura une variété de fourmis, chacune répondant aux besoins spécifiques de la reine. Un type particulier de fourmi, dicté par la hiérarchie, émergera lorsque la larve atteindra la maturité.
 
-    Ant Roles: 
-    >Ants should adhere to their roles within the colony (workers, queen, etc.) with role-specific behaviors. For instance, workers are dedicated to tasks such as construction, food collection, and other essential activities. The queen, on the other hand, ensures reproduction and the colony's long-term survival. The specialization of roles enhances efficiency and guarantees the prosperous survival of the community as a whole.
+#### Galeries et Nourriture :
+Les utilisateurs devraient pouvoir créer des galeries et distribuer de la nourriture dans l'environnement.
 
-    Pheromones: 
-    >Ants should emit pheromones to communicate with each other and mark paths. This chemical communication system plays a pivotal role in the cohesion and organization of the colony. As ants move about their environment, they release pheromones, leaving a trail that can be followed by other members.This allows other ants to find their way back to food or simply return to the nest.
-- 2.3 Time Management
+#### Intelligence Artificielle des Fourmis :
+Les fourmis devraient être équipées d'algorithmes d'IA pour leur permettre de se déplacer, de chercher de la nourriture, d'interagir avec l'environnement et de remplir leurs rôles spécifiques. Nous avons choisi d'implémenter une IA de base dans notre simulation pour améliorer l'équité. En fournissant aux fourmis une IA simple, elles acquièrent la capacité de prendre des décisions individuelles, favorisant un comportement plus nuancé et varié par rapport à un algorithme uniforme appliqué à chaque fourmi. L'objectif de cette approche est d'isoler le comportement de chaque fourmi dans le programme, permettant une simulation plus réaliste et dynamique où chaque fourmi peut réagir de manière autonome à son environnement.
 
-    Clock: 
-    >The application should implement a clock to track the passage of days in the simulation.
+#### Rôles des Fourmis :
+Les fourmis devraient respecter leurs rôles au sein de la colonie (ouvrières, reine, etc.) avec des comportements spécifiques à chaque rôle. Par exemple, les ouvrières sont dédiées à des tâches telles que la construction, la collecte de nourriture et d'autres activités essentielles. La reine, quant à elle, assure la reproduction et la survie à long terme de la colonie. La spécialisation des rôles améliore l'efficacité et garantit la survie prospère de la communauté dans son ensemble.
 
-    Probability of Death: 
-    >Each day, ants should have a probability of dying, simulating the natural life cycle of ants.
+#### Phéromones :
+Les fourmis devraient émettre des phéromones pour communiquer entre elles et marquer des chemins. Ce système de communication chimique joue un rôle essentiel dans la cohésion et l'organisation de la colonie. En se déplaçant dans leur environnement, les fourmis libèrent des phéromones, laissant une traînée qui peut être suivie par d'autres membres. Cela permet aux autres fourmis de retrouver leur chemin vers la nourriture ou simplement de retourner au nid.
 
-    Finding Food: 
-    >Each day, there should be a probability for ants to find food.
+### 2.3 Gestion du Temps
 
-    Time Acceleration: 
-    >Users should be able to accelerate the passage of time to observe the colony's evolution at different speeds.
+#### Horloge :
+L'application devrait implémenter une horloge pour suivre le passage des jours dans la simulation.
 
-### 3. Programming Language
+#### Probabilité de Mort :
+Chaque jour, les fourmis devraient avoir une probabilité de mourir, simulant le cycle de vie naturel des fourmis.
 
-The project will be developed using the Python programming language.
+#### Recherche de Nourriture :
+Chaque jour, il devrait y avoir une probabilité pour que les fourmis trouvent de la nourriture.
 
-### 4. Agile Planning
+#### Accélération du Temps :
+Les utilisateurs devraient pouvoir accélérer le passage du temps pour observer l'évolution de la colonie à différentes vitesses.
 
-The project will follow an agile development methodology, allowing for iterative iterations and continuous adjustments based on client needs.
+## 3. Langage de Programmation
+Le projet sera développé en utilisant le langage de programmation Python.
 
-### 5. Technical Constraints
+## 4. Planification Agile
+Le projet suivra une méthodologie de développement agile, permettant des itérations itératives et des ajustements continus en fonction des besoins du client.
 
-The application must be compatible with common operating systems (Windows, macOS, Linux).
-The Python libraries and modules used must be well-documented.
+## 5. Contraintes Techniques
+L'application doit être compatible avec les systèmes d'exploitation courants (Windows, macOS, Linux). Les bibliothèques et modules Python utilisés doivent être bien documentés.
 
-### 6. Monitoring and Validation
+## 6. Suivi et Validation
+Nous prévoyons de collaborer étroitement avec le client, en recherchant des avis d'experts pour affiner et améliorer le programme de simulation. Notre objectif est d'aider le client à développer un programme qui s'aligne parfaitement sur ses attentes, garantissant une solution personnalisée et efficace.
 
-We plan to collaborate closely with the client, seeking expert input to refine and enhance the simulation program. Our goal is to assist the client in developing a program that aligns seamlessly with their expectations, ensuring a tailored and effective solution.
-
-### 7. Conclusion
-
-This project specification outlines the requirements for a 3D ant colony simulation. The MVP includes a basic simulation with a single ant, a clock, time management, and minimal interactions. The project will be executed by the "2TL2-6" group over a 7-week period, following an agile methodology for flexibility.
+## 7. Conclusion
+Cette spécification de projet définit les exigences pour une simulation de colonie de fourmis en 3D. Le PMV inclut une simulation de base avec une seule fourmi, une horloge, une gestion du temps et des interactions minimales. Le projet sera réalisé par le groupe "2TL2-6" sur une période de 7 semaines, en suivant une méthodologie agile pour plus de flexibilité
 
 ***
 
