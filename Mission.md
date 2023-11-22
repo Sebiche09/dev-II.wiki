@@ -25,7 +25,39 @@ Le PMV pour notre projet comprend :
 #### Fonctionnalités de Base :
 Le programme permettra d'ajouter des tâches, d'afficher la liste des tâches, de marquer une tâche comme terminée et de supprimer une tâche.
 
-### 2.3 Persistance des Données
+### 2.3 User Stories
+
+#### 2.3.1 Ajout de Tâches
+En tant qu'utilisateur, je veux pouvoir ajouter une nouvelle tâche à ma liste.
+   - Critères d'acceptation :
+     - L'utilisateur peut spécifier le nom de la tâche à ajouter.
+     - La nouvelle tâche est ajoutée à la liste existante.
+
+#### 2.3.2 Affichage de la Liste
+En tant qu'utilisateur, je veux pouvoir voir la liste complète de mes tâches.
+   - Critères d'acceptation :
+     - L'utilisateur peut afficher la liste de toutes les tâches enregistrées.
+     - Chaque tâche est présentée de manière claire avec un identifiant unique.
+
+#### 2.3.3 Marquage comme Terminée
+En tant qu'utilisateur, je veux pouvoir marquer une tâche comme terminée.
+   - Critères d'acceptation :
+     - L'utilisateur peut indiquer l'achèvement d'une tâche spécifique.
+     - La tâche marquée comme terminée est mise à jour dans la liste.
+
+#### 2.3.4 Suppression de Tâches
+En tant qu'utilisateur, je veux pouvoir supprimer une tâche de ma liste.
+   - Critères d'acceptation :
+     - L'utilisateur peut choisir de supprimer une tâche spécifique.
+     - La tâche supprimée n'apparaît plus dans la liste.
+
+#### 2.3.5 Sauvegarde des Tâches
+En tant qu'utilisateur, je veux pouvoir sauvegarder mes tâches pour les retrouver ultérieurement.
+   - Critères d'acceptation :
+     - Les tâches sont sauvegardées dans un fichier JSON.
+     - À chaque lancement du programme, les tâches précédemment enregistrées sont chargées.
+
+### 2.4 Persistance des Données
 
 #### Stockage des Tâches :
 Les tâches seront sauvegardées dans un fichier JSON pour assurer la persistance des données entre les sessions d'utilisation du programme.
